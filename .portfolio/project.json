@@ -1,0 +1,12 @@
+{
+  "title": "cognita",
+  "year": "2026",
+  "order": 60,
+  "summary": "an mcp server that lets your ai agent search your personal library. ingest pdfs and epubs, then get answers with citations down to the page.",
+  "outcome": "every answer traced back to the page",
+  "stack": ["python", "mcp", "postgres", "pgvector", "claude api"],
+  "cover": {
+    "src": "cover.webp",
+    "alt": "the fifteen tools cognita exposes over mcp"
+  }
+}
